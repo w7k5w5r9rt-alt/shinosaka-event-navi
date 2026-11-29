@@ -55,35 +55,35 @@
     "priority": "important"
   },
   {
-    "id": "change-8ad927e8798cf453",
+    "id": "change-be07ed3b3be91e2c",
     "type": "page_changed",
     "title": "京セラドーム大阪 公式スケジュール のページ変更を検知",
     "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
     "source": "京セラドーム大阪 公式スケジュール",
     "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=4&yearId=2027",
-    "detectedAt": "2026-11-28T20:16:53.840486+00:00",
+    "detectedAt": "2026-11-29T07:40:27.647422+00:00",
     "status": "要確認",
     "priority": "info"
   },
   {
-    "id": "change-074f8535112db676",
+    "id": "change-5e05e91ac561c20d",
     "type": "page_changed",
     "title": "ガンバ大阪 公式試合日程 のページ変更を検知",
     "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
     "source": "ガンバ大阪 公式試合日程",
     "url": "https://www.gamba-osaka.net/game/",
-    "detectedAt": "2026-11-28T20:16:53.840486+00:00",
+    "detectedAt": "2026-11-29T07:40:27.647422+00:00",
     "status": "要確認",
     "priority": "info"
   },
   {
-    "id": "change-d5a437da173fcff3",
+    "id": "change-50c4d449bbec92df",
     "type": "page_changed",
     "title": "万博記念公園 公式イベント一覧 のページ変更を検知",
     "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
     "source": "万博記念公園 公式イベント一覧",
     "url": "https://www.expo70-park.jp/events/during-events/",
-    "detectedAt": "2026-11-28T20:16:53.840486+00:00",
+    "detectedAt": "2026-11-29T07:40:27.647422+00:00",
     "status": "要確認",
     "priority": "info"
   },
@@ -94,7 +94,18 @@
     "message": "サイト取得失敗。中止とは判断しないでください。",
     "source": "インテックス大阪 公式イベント情報",
     "url": "https://www.intex-osaka.com/jp/event/",
-    "detectedAt": "2026-11-28T20:16:53.840486+00:00",
+    "detectedAt": "2026-11-29T07:40:27.647422+00:00",
+    "status": "要確認",
+    "priority": "info"
+  },
+  {
+    "id": "change-6b49f995bd98c46c",
+    "type": "page_changed",
+    "title": "コスモスクエア開発協議会（インテックス大阪予定表） のページ変更を検知",
+    "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
+    "source": "コスモスクエア開発協議会（インテックス大阪予定表）",
+    "url": "https://www.cosmosquare-djc.jp/eventinfo/",
+    "detectedAt": "2026-11-29T07:40:27.647422+00:00",
     "status": "要確認",
     "priority": "info"
   },
@@ -117,17 +128,6 @@
     "source": "大阪観光局 MICEカレンダー",
     "url": "https://mice.osaka-info.jp/businesses/calendar/_partial/ja/index.html",
     "detectedAt": "2026-11-24T00:01:46.851988+00:00",
-    "status": "要確認",
-    "priority": "info"
-  },
-  {
-    "id": "change-abd41050cd176abe",
-    "type": "page_changed",
-    "title": "コスモスクエア開発協議会（インテックス大阪予定表） のページ変更を検知",
-    "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
-    "source": "コスモスクエア開発協議会（インテックス大阪予定表）",
-    "url": "https://www.cosmosquare-djc.jp/eventinfo/",
-    "detectedAt": "2026-11-23T07:51:35.340125+00:00",
     "status": "要確認",
     "priority": "info"
   },
