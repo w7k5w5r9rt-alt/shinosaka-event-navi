@@ -1,7 +1,7 @@
 {
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=11&yearId=2026": {
-    "hash": "5c5dc9f82427e352e9f491a45fcb085c0ebfd60d0fc71b968fa18302bbf4adca",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "471b611196333956035ca044d63b1d056cd6b0e83e5ea8da16123c3f5d6c9915",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 18,
     "previousExtracted": 18,
@@ -9,8 +9,8 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=12&yearId=2026": {
-    "hash": "4b6302ece2d3f65185cba4f065c9397d6a20cf52a15bdbc392cdafb040898057",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "4955b31eebbc43408a826204987fecce66efb5995a87ff14cc4f299632339d34",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 11,
     "previousExtracted": 11,
@@ -18,8 +18,8 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=1&yearId=2027": {
-    "hash": "04558ec462ca2452265c4730bdc929004e8c3135a9cac0d3c2fc4368af67c279",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "ee7c2e9af4d9e2dd0d6d5c0fe13c147652a4830cfc0715244658278c31c0cdfd",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 16,
     "previousExtracted": 16,
@@ -27,8 +27,8 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=2&yearId=2027": {
-    "hash": "e0d6ac2a6665d665b104a749d95ab044b2d482e4fa0548944ef6cf69e5ab1d1d",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "0079274a468416dab83286f579ff8196941a8b7b06cfa66ad2cc123d0a545e2f",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 9,
     "previousExtracted": 9,
@@ -36,8 +36,8 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027": {
-    "hash": "da5fdb7745dac5ad2fd7a1e1fde3aa1841eb59a81957bc4845fbc88328ac084f",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "cb47d66a9815b5a31a47961863ebc19abb4d27682d29d7dbb8901986fb94b848",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 7,
     "previousExtracted": 7,
@@ -45,8 +45,8 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=4&yearId=2027": {
-    "hash": "a20c18e22a484c0cf03044a288122fdfde5749d03dd5250775c616e8edbac855",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "55dbdd8a487c04d6ebaf330a9b3c460b766ed7940d21442fcbeb13944f1c59f4",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 16,
     "previousExtracted": 16,
@@ -54,17 +54,17 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.osaka-johall.com/event/?ym=202611": {
-    "hash": "1a39454de9f603d03514f599d598b05f2ffa85813cde36c5e58ed413b497bad9",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
-    "status": "ok",
-    "extracted": 1,
+    "hash": "5dbb71cb728c6f036d4421a42cf99889430ee6afddd84c0301f4d85ce9f6684d",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
+    "status": "empty_confirmed",
+    "extracted": 0,
     "previousExtracted": 1,
     "method": "johall",
     "venue": "大阪城ホール"
   },
   "https://www.osaka-johall.com/event/?ym=202612": {
-    "hash": "bce4210dae9f82ac2d7722b987ed78184150625dc126b0914d6301f4aed7d935",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "9a61cb9f579c1f0c702d4ff18cd442ac34a35b83436c1a78f3a895f9409217fd",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 17,
     "previousExtracted": 17,
@@ -72,8 +72,8 @@
     "venue": "大阪城ホール"
   },
   "https://www.osaka-johall.com/event/?ym=202701": {
-    "hash": "29e9b7bce1ad0236f90aa9f0830e06db110b242a16b20f3ee0b431fb14e7869f",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "fe09650288a118b94c5d6db506c4de2ff1e6a41cb28a172e0ad55249e3a81430",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 4,
     "previousExtracted": 4,
@@ -81,8 +81,8 @@
     "venue": "大阪城ホール"
   },
   "https://www.osaka-johall.com/event/?ym=202702": {
-    "hash": "158ebe018d85fc53a8f77b507ea150ce8aea08003300aa9443d22394e2cf32ac",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "328b08645d9b2975f7fa625d867b6d20005c6b31cfeb64d37929fa1bcb5838b0",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "empty_confirmed",
     "extracted": 0,
     "previousExtracted": 0,
@@ -90,8 +90,8 @@
     "venue": "大阪城ホール"
   },
   "https://www.osaka-johall.com/event/?ym=202703": {
-    "hash": "5a740f7dd48dd1c76bb047530008f8f403a0e00f083449f3e5cc455a9bf78cd7",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "47a662ecd1818f88d79ea5ce0abae59a21599ca2bf6ddccd17efaa2de28107bf",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 8,
     "previousExtracted": 8,
@@ -99,8 +99,8 @@
     "venue": "大阪城ホール"
   },
   "https://www.osaka-johall.com/event/?ym=202704": {
-    "hash": "b4f268a333bfa117250ea87520404c243d8cb02f18c7e3f761e1e1a2ec739a37",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "4379b56933621daf88d82518ba18a8d8196164e34be274e983378f49b5f82e97",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 6,
     "previousExtracted": 6,
@@ -108,24 +108,24 @@
     "venue": "大阪城ホール"
   },
   "https://www.intex-osaka.com/jp/event/": {
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "error",
-    "error": "HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x79ff098c2ff0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=25)'))",
+    "error": "HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7110ca38b200>, 'Connection to www.intex-osaka.com timed out. (connect timeout=25)'))",
     "method": "structured",
     "venue": "インテックス大阪"
   },
   "https://www.expo70-park.jp/events/during-events/": {
-    "hash": "d5a690a6d8559c9825cacc9a78af0bf86d41184148bb1b61a0e9e1f09dbc40d8",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "3326fc9a3194aa7b00f40c580b14ba99fadec5e93b2baf0cd06743aab7916430",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
-    "extracted": 17,
+    "extracted": 16,
     "previousExtracted": 17,
     "method": "expo_park",
     "venue": "万博記念公園"
   },
   "https://www.gamba-osaka.net/game/": {
-    "hash": "68f193fc098d4db3cb8547b1791b221607e4b55ab78f993ba700b95783fb6374",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "486a8c4c93306dbc52265db8e8eb37e25b5e1a2eb182b95a2cf7cd166fa0e1f9",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 6,
     "previousExtracted": 6,
@@ -134,7 +134,7 @@
   },
   "https://mice.osaka-info.jp/businesses/calendar/_partial/ja/index.html": {
     "hash": "a4373d9a436355952045d25a897ca91f15464ba2175561326c2becadcc6fa363",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
     "extracted": 6,
     "previousExtracted": 6,
@@ -142,10 +142,10 @@
     "venue": "大阪市内（会場要確認）"
   },
   "https://www.cosmosquare-djc.jp/eventinfo/": {
-    "hash": "d2630b2061ff6c51b0e6a9f24103e68d2b941cdd0b442def33392575a042ab40",
-    "checkedAt": "2026-11-29T07:40:27.647422+00:00",
+    "hash": "aff1704a2e848b7b971345b042240c979bbc63e85c0ee367e6555f66ea61bea0",
+    "checkedAt": "2026-11-29T20:40:49.835004+00:00",
     "status": "ok",
-    "extracted": 74,
+    "extracted": 73,
     "previousExtracted": 74,
     "method": "intex_supplement",
     "venue": "インテックス大阪"

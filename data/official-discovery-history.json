@@ -397,6 +397,7 @@
     "auto-f5f3f67b68459493",
     "auto-f5f9bcd53d7f19cf",
     "auto-f6e135f23ef5eda0",
+    "auto-f7ee87e42aa1a847",
     "auto-f8e5a78f19a5fd48",
     "auto-f944967a046bb04d",
     "auto-faf10c0de6710819",
@@ -410,6 +411,16 @@
     "auto-ffd0ffe46e48e133"
   ],
   "entries": [
+    {
+      "id": "auto-f7ee87e42aa1a847",
+      "title": "めざせ！災害サバイバルマスター1DAYチャレンジ",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/74668/",
+      "firstSeenAt": "2026-11-29T20:40:49.835004+00:00"
+    },
     {
       "id": "auto-108f1e79287756f5",
       "title": "MISIA",
@@ -1401,5 +1412,5 @@
       "firstSeenAt": "2026-11-01T07:23:42.709473+00:00"
     }
   ],
-  "updatedAt": "2026-11-29T07:40:27.647422+00:00"
+  "updatedAt": "2026-11-29T20:40:49.835004+00:00"
 }
