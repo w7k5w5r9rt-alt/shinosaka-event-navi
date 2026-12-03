@@ -96,6 +96,7 @@
     "auto-36648a30553c6006",
     "auto-38eaa7983dee00cf",
     "auto-397ff6f5091dfe8a",
+    "auto-3ae88ad526687d51",
     "auto-3bc98b5c3df00c4b",
     "auto-3c2327b6641589c7",
     "auto-3cb25e85458e3533",
@@ -272,6 +273,7 @@
     "auto-a2baef892719f8d8",
     "auto-a301dc2ff5988374",
     "auto-a320510d62dc3755",
+    "auto-a34ed7d533e5aabf",
     "auto-a35b2af1ac15f3f5",
     "auto-a3c1da397a680e4f",
     "auto-a42d203193b0ef03",
@@ -358,6 +360,7 @@
     "auto-d6ba95a81c973ce6",
     "auto-d73c932e70230e19",
     "auto-d75fe35060882e5d",
+    "auto-d822c1c9d076a523",
     "auto-d85d11afb8a32f02",
     "auto-d8737fd5599e4cda",
     "auto-d8ae85f967e60366",
@@ -433,6 +436,36 @@
     "auto-ffd0ffe46e48e133"
   ],
   "entries": [
+    {
+      "id": "auto-d822c1c9d076a523",
+      "title": "LIVE SDD 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "venue": "大阪城ホール",
+      "source": "大阪城ホール 公式スケジュール",
+      "url": "https://www.osaka-johall.com/event/?ym=202701",
+      "firstSeenAt": "2026-12-03T07:46:40.303497+00:00"
+    },
+    {
+      "id": "auto-3ae88ad526687d51",
+      "title": "LIVE SDD BICYCLE 2027",
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "venue": "大阪城ホール",
+      "source": "大阪城ホール 公式スケジュール",
+      "url": "https://www.osaka-johall.com/event/?ym=202701",
+      "firstSeenAt": "2026-12-03T07:46:40.303497+00:00"
+    },
+    {
+      "id": "auto-a34ed7d533e5aabf",
+      "title": "【受付終了】野鳥観察会＜要事前申込＞",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/78098/",
+      "firstSeenAt": "2026-12-03T07:46:40.303497+00:00"
+    },
     {
       "id": "auto-e853b1533c50c394",
       "title": "オリックスvsソフトバンク",
@@ -1654,5 +1687,5 @@
       "firstSeenAt": "2026-11-01T07:23:42.709473+00:00"
     }
   ],
-  "updatedAt": "2026-12-02T02:59:29.550452+00:00"
+  "updatedAt": "2026-12-03T07:46:40.303497+00:00"
 }
