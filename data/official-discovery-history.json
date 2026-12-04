@@ -70,6 +70,7 @@
     "auto-26fcbf6183574838",
     "auto-276367976e076040",
     "auto-27e757b3cb23a8fe",
+    "auto-287a3c1961a4ac7f",
     "auto-28935b99e806c5a9",
     "auto-28b3ad17c548a3b4",
     "auto-2948cc17bccf0db8",
@@ -436,6 +437,16 @@
     "auto-ffd0ffe46e48e133"
   ],
   "entries": [
+    {
+      "id": "auto-287a3c1961a4ac7f",
+      "title": "万博フリマ「東の広場」",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/78764/",
+      "firstSeenAt": "2026-12-04T08:01:38.948662+00:00"
+    },
     {
       "id": "auto-d822c1c9d076a523",
       "title": "LIVE SDD 2027",
@@ -1687,5 +1698,5 @@
       "firstSeenAt": "2026-11-01T07:23:42.709473+00:00"
     }
   ],
-  "updatedAt": "2026-12-03T07:46:40.303497+00:00"
+  "updatedAt": "2026-12-04T08:01:38.948662+00:00"
 }
