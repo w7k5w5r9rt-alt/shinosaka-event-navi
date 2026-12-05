@@ -49,6 +49,7 @@
     "auto-1cb740f83d2d1097",
     "auto-1d7d7149e4cdf154",
     "auto-1d98f89d9c8133fe",
+    "auto-1e3fb0e569cc0413",
     "auto-1edc71eadfa3cdfe",
     "auto-1ef0036b25f569af",
     "auto-1f9e97421e38d511",
@@ -437,6 +438,16 @@
     "auto-ffd0ffe46e48e133"
   ],
   "entries": [
+    {
+      "id": "auto-1e3fb0e569cc0413",
+      "title": "日本庭園ボランティアガイド（2026年12月）",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/77564/",
+      "firstSeenAt": "2026-12-05T20:40:33.180686+00:00"
+    },
     {
       "id": "auto-287a3c1961a4ac7f",
       "title": "万博フリマ「東の広場」",
@@ -1698,5 +1709,5 @@
       "firstSeenAt": "2026-11-01T07:23:42.709473+00:00"
     }
   ],
-  "updatedAt": "2026-12-05T07:59:55.407453+00:00"
+  "updatedAt": "2026-12-05T20:40:33.180686+00:00"
 }

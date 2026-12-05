@@ -3957,7 +3957,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-dbde13ae1fb57c1b",
@@ -4209,7 +4209,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-9b82686c42698564",
@@ -4263,7 +4263,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-6a22f396787b54eb",
@@ -4281,7 +4281,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-ad08f46e8f28fbca",
@@ -4299,7 +4299,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-69c7cd171a49de11",
@@ -4317,7 +4317,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-c03356c3d1472434",
@@ -4371,7 +4371,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-3dd0ac2ed226b653",
@@ -4407,7 +4407,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-9ff43e591d2facc2",
@@ -4425,7 +4425,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-135e8cbe2b6df274",
@@ -4461,7 +4461,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-31e04107e40ed284",
@@ -4497,7 +4497,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-8f2c2a87698e5c37",
@@ -4515,7 +4515,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-a34ed7d533e5aabf",
@@ -4533,7 +4533,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-b378db4c13ae6d52",
@@ -4551,7 +4551,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-d75fe35060882e5d",
@@ -4569,7 +4569,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-7ce59b54dc514f89",
@@ -4623,7 +4623,25 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
+  },
+  {
+    "id": "auto-1e3fb0e569cc0413",
+    "title": "日本庭園ボランティアガイド（2026年12月）",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "",
+    "category": "公園イベント",
+    "venue": "万博記念公園",
+    "scale": 3,
+    "access": 3,
+    "url": "https://www.expo70-park.jp/event/77564/",
+    "notes": "公開情報から自動抽出。日時・変更・中止は主催者・会場の公式サイトで再確認。 公式一覧から取得。期間や実施日を詳細ページで確認。",
+    "source": "万博記念公園 公式イベント一覧",
+    "verified": false,
+    "autoCollected": true,
+    "status": "scheduled",
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-49d4faee07e453c2",
@@ -4641,7 +4659,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-dcc787d405ba583b",
@@ -4659,7 +4677,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-8f2c5e9b636e6f45",
@@ -4677,7 +4695,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-57480f5b2dc77bb4",
@@ -4695,7 +4713,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-ccab78aa452ebcea",
@@ -4731,7 +4749,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-9b6db0c2e26e8f20",
@@ -4749,7 +4767,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-ce3adeaa6d291b6e",
@@ -4767,7 +4785,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-2a848ed2625c090d",
@@ -4785,7 +4803,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-5aee65a3b16d1a51",
@@ -4821,7 +4839,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-801309d034845645",
@@ -4839,7 +4857,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-abb345f198ef1b74",
@@ -4857,7 +4875,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-823ea7a2065bc428",
@@ -4875,7 +4893,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-e7da7eab4a79e237",
@@ -4893,7 +4911,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-a248e4393629ed1c",
@@ -4911,7 +4929,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-9d2a4a8b437a841e",
@@ -4929,7 +4947,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-7feda02b28f1c186",
@@ -4947,7 +4965,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-f7ee87e42aa1a847",
@@ -4965,7 +4983,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-65f6228af627d729",
@@ -4983,7 +5001,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-0887ff7e5be0aa6d",
@@ -5019,7 +5037,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-b7b23d3499b4e69e",
@@ -5037,7 +5055,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-bfacfaf63f20d98b",
@@ -5055,7 +5073,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-0b2699d059593492",
@@ -5073,7 +5091,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-1b490cd062dc1cd5",
@@ -5091,7 +5109,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-bc905235622d8b2b",
@@ -5109,7 +5127,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-802ad5575d339b74",
@@ -5127,7 +5145,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-f56df91c27d9685e",
@@ -5181,7 +5199,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-acadadfce6f01ccc",
@@ -5217,7 +5235,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-6634000d40cce608",
@@ -5235,7 +5253,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-e50b39bdb74beaae",
@@ -5253,7 +5271,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-2d40195e6e973ca2",
@@ -5271,7 +5289,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-e69627d4cafa03eb",
@@ -5307,7 +5325,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-287a3c1961a4ac7f",
@@ -5325,7 +5343,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-f5f3f67b68459493",
@@ -5361,7 +5379,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-59fa7bcbf946af76",
@@ -5415,7 +5433,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-27e757b3cb23a8fe",
@@ -5433,7 +5451,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-6672ee8fe3a15874",
@@ -5451,7 +5469,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-e941a7ac872a7b62",
@@ -5469,7 +5487,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-ff0a8dd43343fab6",
@@ -5487,7 +5505,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-5bb0ecc5c265d904",
@@ -5523,7 +5541,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-1574a6955ae5582e",
@@ -5541,7 +5559,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-e3ae3505d48bf058",
@@ -5577,7 +5595,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-761b081ed3766a5a",
@@ -5595,7 +5613,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-c7c72535582984a6",
@@ -5631,7 +5649,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-18608713e84a2f07",
@@ -5649,7 +5667,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-d30426fe8b646046",
@@ -5667,7 +5685,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-eb3a38b47eefe1c9",
@@ -5685,7 +5703,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-5e48ce57426803d1",
@@ -5721,7 +5739,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-1a26039958e075b6",
@@ -5739,7 +5757,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-5fa9dcb7cbfe502d",
@@ -5757,7 +5775,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-be617459c709458c",
@@ -5775,7 +5793,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-8a0e2bb2347b1b40",
@@ -5793,7 +5811,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-d8ae85f967e60366",
@@ -5811,7 +5829,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-55e2e4ac2649106f",
@@ -5829,7 +5847,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-05e0adf3396f7a80",
@@ -5847,7 +5865,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-d822c1c9d076a523",
@@ -5883,7 +5901,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-1fa56881c7a7ff8e",
@@ -5901,7 +5919,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-aebd6902075ec01f",
@@ -5919,7 +5937,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-c9378ff54d5ebd8f",
@@ -5937,7 +5955,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-3ae88ad526687d51",
@@ -5973,7 +5991,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-920aac610b637f77",
@@ -5991,7 +6009,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-8bdcd8a96b328dd9",
@@ -6009,7 +6027,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-38eaa7983dee00cf",
@@ -6027,7 +6045,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-8326d3a2868d5ac2",
@@ -6045,7 +6063,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-a320510d62dc3755",
@@ -6063,7 +6081,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-01a8acb6a6408755",
@@ -6081,7 +6099,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-674370bd3ab29949",
@@ -6099,7 +6117,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-44fe93e0b4e84946",
@@ -6117,7 +6135,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-fc4327d1b80ba43f",
@@ -6135,7 +6153,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-24b818282269d1e9",
@@ -6153,7 +6171,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-9a721f26107e2576",
@@ -6171,7 +6189,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-e4f495749d9a2e2e",
@@ -6189,7 +6207,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-fbc1ef7bb5fb50f9",
@@ -6207,7 +6225,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-776a362c39bcea4a",
@@ -6225,7 +6243,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-888e62c73b630c7d",
@@ -6243,7 +6261,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-6e2238bd1172de77",
@@ -6261,7 +6279,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-7003a533a18c6ebb",
@@ -6279,7 +6297,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-faf10c0de6710819",
@@ -6297,7 +6315,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-c5e07917cbb54a15",
@@ -6315,7 +6333,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-3e488d67e10b3eb2",
@@ -6333,7 +6351,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-2948cc17bccf0db8",
@@ -6351,7 +6369,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-e78b976cb77526d0",
@@ -6369,7 +6387,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-9a87782d5dec2d7b",
@@ -6387,7 +6405,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-c0ba0ffdf45529b2",
@@ -6405,7 +6423,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-124eb4f52fccbcc4",
@@ -6423,7 +6441,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-fbb85e0373ea7162",
@@ -6441,7 +6459,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-2be6f580392078e6",
@@ -6459,7 +6477,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-deb5972417044a00",
@@ -6477,7 +6495,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-a5004b14515fcbc7",
@@ -6495,7 +6513,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-c993153136be6f36",
@@ -6513,7 +6531,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-3e3ef0ff7adf19ba",
@@ -6531,7 +6549,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-250112cae57fae1a",
@@ -6549,7 +6567,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-96cda0f15528b6ae",
@@ -6567,7 +6585,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-2656e2dc4596cb11",
@@ -6585,7 +6603,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-3f33692cd38ca526",
@@ -6603,7 +6621,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-b583bd2c9fcf97ef",
@@ -6621,7 +6639,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-69b7e70adb4ac434",
@@ -6639,7 +6657,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-0c3ad31656132fe4",
@@ -6657,7 +6675,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-2f3b6e3e32d1d121",
@@ -6693,7 +6711,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-108f1e79287756f5",
@@ -6729,7 +6747,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-48fdeb2fda7b250e",
@@ -6765,7 +6783,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-ebc086d71b1ee56f",
@@ -6873,7 +6891,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-40e66fbafa74473f",
@@ -6891,7 +6909,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-252c5291de2056c6",
@@ -6909,7 +6927,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-81040a5e2d4bad4d",
@@ -6927,7 +6945,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-f4e7026252aa38f0",
@@ -6945,7 +6963,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-727ea4c4ba368ffe",
@@ -6963,7 +6981,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-9b960f1d030e2c05",
@@ -6981,7 +6999,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-0d9f5f4da5b20b81",
@@ -7017,7 +7035,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-4f923c7e8dd215be",
@@ -7035,7 +7053,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-73f37009cd425de3",
@@ -7071,7 +7089,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-a3c1da397a680e4f",
@@ -7089,7 +7107,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-34a5e52f9dd801ee",
@@ -7107,7 +7125,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-78c95552ee7f41cc",
@@ -7125,7 +7143,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-c1e13fd43d36d7d5",
@@ -7143,7 +7161,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-56a97b3149a95644",
@@ -7161,7 +7179,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-45abd201b01e97b4",
@@ -7179,7 +7197,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-853737c749096497",
@@ -7197,7 +7215,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-5279d19b9622e9e7",
@@ -7215,7 +7233,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-56910edf530941a5",
@@ -7269,7 +7287,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-1a4f4b3ab2fd05aa",
@@ -7287,7 +7305,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-60beebef50185127",
@@ -7323,7 +7341,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-d4ab9d961360b585",
@@ -7359,7 +7377,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-24c990ec8a154bc0",
@@ -7377,7 +7395,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-008bae040b12fffc",
@@ -7413,7 +7431,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-532c63dd2950552f",
@@ -7449,7 +7467,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-ce2a1f9c7c20784c",
@@ -7467,7 +7485,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-44d5945079485d7b",
@@ -7503,7 +7521,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-da5db2691cc93c53",
@@ -7539,7 +7557,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-6165c24ef4901f4b",
@@ -7647,7 +7665,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-49a6844a0a073cb7",
@@ -7683,7 +7701,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-52b1215e569d47d0",
@@ -7701,7 +7719,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-726d409f0f4178cd",
@@ -7719,7 +7737,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-71c2bf90ac48f1f6",
@@ -7737,7 +7755,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-1511539d618d13a5",
@@ -7773,7 +7791,7 @@
     "verified": false,
     "autoCollected": true,
     "status": "scheduled",
-    "checkedAt": "2026-12-05T07:59:55.407453+00:00"
+    "checkedAt": "2026-12-05T20:40:33.180686+00:00"
   },
   {
     "id": "auto-5a11d9a0aa6ac580",
