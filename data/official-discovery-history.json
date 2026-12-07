@@ -68,6 +68,7 @@
     "auto-250112cae57fae1a",
     "auto-252c5291de2056c6",
     "auto-2656e2dc4596cb11",
+    "auto-2673e453f71c8eca",
     "auto-26fcbf6183574838",
     "auto-276367976e076040",
     "auto-27e757b3cb23a8fe",
@@ -101,6 +102,7 @@
     "auto-3ae88ad526687d51",
     "auto-3bc98b5c3df00c4b",
     "auto-3c2327b6641589c7",
+    "auto-3c4dd27ab6b5b4f2",
     "auto-3cb25e85458e3533",
     "auto-3dd0ac2ed226b653",
     "auto-3e3ef0ff7adf19ba",
@@ -112,6 +114,7 @@
     "auto-435476797ad0f81a",
     "auto-44d5945079485d7b",
     "auto-44fe93e0b4e84946",
+    "auto-45761d78b29ea4ec",
     "auto-4583acf95eb95076",
     "auto-45abd201b01e97b4",
     "auto-47bd9527a3809000",
@@ -125,6 +128,7 @@
     "auto-4b40d3fc4c82fb2b",
     "auto-4b6d3acf4851e8dd",
     "auto-4b934af38b94298a",
+    "auto-4d084aa1e57fe858",
     "auto-4d6d0978172431b8",
     "auto-4dee06a859d10cc5",
     "auto-4f923c7e8dd215be",
@@ -139,6 +143,7 @@
     "auto-56a97b3149a95644",
     "auto-56c90b767cb69731",
     "auto-57480f5b2dc77bb4",
+    "auto-57e722f06ca4664b",
     "auto-586aeb69f87f5640",
     "auto-5905519693fa385e",
     "auto-5918659980ea067b",
@@ -246,6 +251,7 @@
     "auto-91d9f8914b3d4843",
     "auto-920aac610b637f77",
     "auto-9317cb38920e63af",
+    "auto-933ace91d6e03349",
     "auto-941233067afd9156",
     "auto-95a33c88a182b191",
     "auto-9679b332b35ec833",
@@ -297,6 +303,7 @@
     "auto-ac2c668bc3992abd",
     "auto-acadadfce6f01ccc",
     "auto-acba6331d00f275c",
+    "auto-acd7afd9a34675b7",
     "auto-ad08f46e8f28fbca",
     "auto-aebd6902075ec01f",
     "auto-b048f696bc8015ec",
@@ -399,6 +406,7 @@
     "auto-e941a7ac872a7b62",
     "auto-ea08f6e85b060ab5",
     "auto-ea6f24c7bee7eb4b",
+    "auto-eadd80bdba8e90ef",
     "auto-eb3a38b47eefe1c9",
     "auto-ebc086d71b1ee56f",
     "auto-ec39e3f0a8c8af40",
@@ -427,7 +435,9 @@
     "auto-f6e135f23ef5eda0",
     "auto-f7ee87e42aa1a847",
     "auto-f8e5a78f19a5fd48",
+    "auto-f8f0affda4769a3a",
     "auto-f944967a046bb04d",
+    "auto-fa856d010fdfa065",
     "auto-faf10c0de6710819",
     "auto-fbb85e0373ea7162",
     "auto-fbc1ef7bb5fb50f9",
@@ -439,6 +449,106 @@
     "auto-ffd0ffe46e48e133"
   ],
   "entries": [
+    {
+      "id": "auto-933ace91d6e03349",
+      "title": "ACEes",
+      "start": "2027-05-04",
+      "end": "2027-05-04",
+      "venue": "大阪城ホール",
+      "source": "大阪城ホール 公式スケジュール",
+      "url": "https://www.osaka-johall.com/event/?ym=202705",
+      "firstSeenAt": "2026-12-07T08:31:27.853792+00:00"
+    },
+    {
+      "id": "auto-acd7afd9a34675b7",
+      "title": "ACEes",
+      "start": "2027-05-05",
+      "end": "2027-05-05",
+      "venue": "大阪城ホール",
+      "source": "大阪城ホール 公式スケジュール",
+      "url": "https://www.osaka-johall.com/event/?ym=202705",
+      "firstSeenAt": "2026-12-07T08:31:27.853792+00:00"
+    },
+    {
+      "id": "auto-3c4dd27ab6b5b4f2",
+      "title": "たこを作って上げよう＜要事前申込＞",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/78934/",
+      "firstSeenAt": "2026-12-07T08:31:27.853792+00:00"
+    },
+    {
+      "id": "auto-45761d78b29ea4ec",
+      "title": "越冬昆虫の観察会＜要事前申込＞",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/78937/",
+      "firstSeenAt": "2026-12-07T08:31:27.853792+00:00"
+    },
+    {
+      "id": "auto-57e722f06ca4664b",
+      "title": "水辺の生きものしらべ隊！池干しレスキュー編",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/78939/",
+      "firstSeenAt": "2026-12-07T08:31:27.853792+00:00"
+    },
+    {
+      "id": "auto-eadd80bdba8e90ef",
+      "title": "プラネタリウムドームで星空観察＜要事前申込＞",
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/78943/",
+      "firstSeenAt": "2026-12-07T08:31:27.853792+00:00"
+    },
+    {
+      "id": "auto-4d084aa1e57fe858",
+      "title": "野鳥観察会＜要事前申込＞",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/78946/",
+      "firstSeenAt": "2026-12-07T08:31:27.853792+00:00"
+    },
+    {
+      "id": "auto-2673e453f71c8eca",
+      "title": "野鳥観察会＜要事前申込＞",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/78949/",
+      "firstSeenAt": "2026-12-07T08:31:27.853792+00:00"
+    },
+    {
+      "id": "auto-f8f0affda4769a3a",
+      "title": "冬の野鳥観察講座＜要事前申込＞",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/78952/",
+      "firstSeenAt": "2026-12-07T08:31:27.853792+00:00"
+    },
+    {
+      "id": "auto-fa856d010fdfa065",
+      "title": "冬の星座観望会＜要事前申込・抽選制＞",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/78955/",
+      "firstSeenAt": "2026-12-07T08:31:27.853792+00:00"
+    },
     {
       "id": "auto-8104598f43263b73",
       "title": "子ども農体験 ～田んぼで学ぶSDGs～ ＜要事前申込＞",
@@ -1720,5 +1830,5 @@
       "firstSeenAt": "2026-11-01T07:23:42.709473+00:00"
     }
   ],
-  "updatedAt": "2026-12-06T20:42:13.874677+00:00"
+  "updatedAt": "2026-12-07T08:31:27.853792+00:00"
 }
