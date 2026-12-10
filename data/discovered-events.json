@@ -1,8 +1,25 @@
 {
   "version": "7.22-discovery-history",
-  "checkedAt": "2026-12-09T18:04:10.231457+00:00",
-  "newDiscoveries": [],
+  "checkedAt": "2026-12-10T08:54:43.058131+00:00",
+  "newDiscoveries": [
+    {
+      "id": "candidate-743934aa31720e76",
+      "title": "アフター万博をひらかたパークで！大阪・関西万博で話題を集めた“ふしぎな石ころ”が体験できる「ノームとふしぎな石ころ」12月19日(土)より開催 - osaka style",
+      "eventDate": "2026-12-19",
+      "detectedAt": "2026-12-10T08:54:43.058131+00:00",
+      "status": "candidate",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81SzFXV21SUFZFcl9hMUNwdWNZUEZ6ZE44ZkVYVVh0VzBqRDNEX0VpMHlzQ3hxVGpuN3dCZTBNbTh6UkxXTkVfN1pZNzVDVFotOE9MTHZNNA?oc=5"
+    }
+  ],
   "discoveryHistory": [
+    {
+      "id": "candidate-743934aa31720e76",
+      "title": "アフター万博をひらかたパークで！大阪・関西万博で話題を集めた“ふしぎな石ころ”が体験できる「ノームとふしぎな石ころ」12月19日(土)より開催 - osaka style",
+      "eventDate": "2026-12-19",
+      "detectedAt": "2026-12-10T08:54:43.058131+00:00",
+      "status": "candidate",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81SzFXV21SUFZFcl9hMUNwdWNZUEZ6ZE44ZkVYVVh0VzBqRDNEX0VpMHlzQ3hxVGpuN3dCZTBNbTh6UkxXTkVfN1pZNzVDVFotOE9MTHZNNA?oc=5"
+    },
     {
       "id": "candidate-ae77f4df49dc784b",
       "title": "大阪駅前第１ビルに特産品が集結 「１ビルまつり」１２月１０・１１日開催 - 47NEWS",
@@ -30,7 +47,19 @@
   ],
   "historyInitialized": true,
   "confirmed": [],
-  "candidates": [],
+  "candidates": [
+    {
+      "id": "candidate-743934aa31720e76",
+      "title": "アフター万博をひらかたパークで！大阪・関西万博で話題を集めた“ふしぎな石ころ”が体験できる「ノームとふしぎな石ころ」12月19日(土)より開催 - osaka style",
+      "dateHint": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81SzFXV21SUFZFcl9hMUNwdWNZUEZ6ZE44ZkVYVVh0VzBqRDNEX0VpMHlzQ3hxVGpuN3dCZTBNbTh6UkxXTkVfN1pZNzVDVFotOE9MTHZNNA?oc=5",
+      "source": "GoogleニュースRSS（未確認）",
+      "published": "Thu, 10 Dec 2026 04:04:31 GMT",
+      "confidence": "candidate",
+      "relevance": 57,
+      "reason": "未来の開催日候補あり・公式照合が必要"
+    }
+  ],
   "queries": 5,
   "successfulQueries": 5,
   "errors": [],
