@@ -1,16 +1,7 @@
 {
   "version": "7.22-discovery-history",
-  "checkedAt": "2026-12-10T08:54:43.058131+00:00",
-  "newDiscoveries": [
-    {
-      "id": "candidate-743934aa31720e76",
-      "title": "アフター万博をひらかたパークで！大阪・関西万博で話題を集めた“ふしぎな石ころ”が体験できる「ノームとふしぎな石ころ」12月19日(土)より開催 - osaka style",
-      "eventDate": "2026-12-19",
-      "detectedAt": "2026-12-10T08:54:43.058131+00:00",
-      "status": "candidate",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81SzFXV21SUFZFcl9hMUNwdWNZUEZ6ZE44ZkVYVVh0VzBqRDNEX0VpMHlzQ3hxVGpuN3dCZTBNbTh6UkxXTkVfN1pZNzVDVFotOE9MTHZNNA?oc=5"
-    }
-  ],
+  "checkedAt": "2026-12-11T05:59:02.015438+00:00",
+  "newDiscoveries": [],
   "discoveryHistory": [
     {
       "id": "candidate-743934aa31720e76",
