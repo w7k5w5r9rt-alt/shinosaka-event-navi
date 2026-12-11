@@ -3,6 +3,7 @@
   "initializedAt": "2026-10-31T17:04:13.980197+00:00",
   "knownIds": [
     "auto-0024a19fdeae813f",
+    "auto-005bfab201e12921",
     "auto-008bae040b12fffc",
     "auto-0152f96372022291",
     "auto-0184137f6772f4f5",
@@ -61,6 +62,7 @@
     "auto-227f72ee76932365",
     "auto-22f114f9ccbf5186",
     "auto-235f99c028389e84",
+    "auto-23e337daacb7fc55",
     "auto-240190c5da472e72",
     "auto-24a9c0ebac74860c",
     "auto-24b818282269d1e9",
@@ -81,6 +83,7 @@
     "auto-2ae8e2490cb6905e",
     "auto-2bce4ec076428032",
     "auto-2be6f580392078e6",
+    "auto-2c5a1a873a5c2634",
     "auto-2d3a0a02cc5610c9",
     "auto-2d40195e6e973ca2",
     "auto-2e4b26288afd5ac8",
@@ -95,6 +98,7 @@
     "auto-34e82a4de9bc0871",
     "auto-355f058cb513458c",
     "auto-3593436d5cfc4d69",
+    "auto-35b105dd2a0146b6",
     "auto-3655ad266629d78f",
     "auto-36648a30553c6006",
     "auto-38eaa7983dee00cf",
@@ -109,6 +113,7 @@
     "auto-3e488d67e10b3eb2",
     "auto-3eb6dee011727201",
     "auto-3f33692cd38ca526",
+    "auto-4062ec39bbf05a38",
     "auto-40e66fbafa74473f",
     "auto-417c05d4cc3e1509",
     "auto-435476797ad0f81a",
@@ -131,6 +136,7 @@
     "auto-4d084aa1e57fe858",
     "auto-4d6d0978172431b8",
     "auto-4dee06a859d10cc5",
+    "auto-4e3ff9579945f180",
     "auto-4f923c7e8dd215be",
     "auto-5279d19b9622e9e7",
     "auto-52b1215e569d47d0",
@@ -203,6 +209,7 @@
     "auto-72c1b798ebf6be86",
     "auto-73302cf1c8c3b93b",
     "auto-73f37009cd425de3",
+    "auto-748468ccb085a98a",
     "auto-755e81442ba86aa3",
     "auto-75afff80e5ffa82f",
     "auto-761b081ed3766a5a",
@@ -235,6 +242,7 @@
     "auto-858bcef92d380d20",
     "auto-865b97dd245c47ae",
     "auto-866b27a3146425a0",
+    "auto-8718c4b25789618b",
     "auto-875871920a86697f",
     "auto-888e62c73b630c7d",
     "auto-88fbf2066f1d4ba7",
@@ -262,6 +270,7 @@
     "auto-999a1e9f28d1e6be",
     "auto-99c18be9c3837d6c",
     "auto-9a30935ed78578a6",
+    "auto-9a4a9123ed40c6dd",
     "auto-9a721f26107e2576",
     "auto-9a87782d5dec2d7b",
     "auto-9b2889de6aa902ee",
@@ -313,6 +322,7 @@
     "auto-b46dcd1000f0ac04",
     "auto-b48e4a74b562710b",
     "auto-b583bd2c9fcf97ef",
+    "auto-b7061210cc4f73ba",
     "auto-b7b23d3499b4e69e",
     "auto-b7c31af4f820af18",
     "auto-b8cd23d658111861",
@@ -386,6 +396,7 @@
     "auto-de40e5a9336ff001",
     "auto-dea3380be2e81660",
     "auto-deb5972417044a00",
+    "auto-dedf83907635f5ca",
     "auto-dfff6f19d3ca3363",
     "auto-e125c7a3b03486ee",
     "auto-e17cabbcfe90c489",
@@ -408,6 +419,7 @@
     "auto-ea6f24c7bee7eb4b",
     "auto-eadd80bdba8e90ef",
     "auto-eb3a38b47eefe1c9",
+    "auto-eb3c10a6a7783a0d",
     "auto-ebc086d71b1ee56f",
     "auto-ec39e3f0a8c8af40",
     "auto-ed959ce2089da0be",
@@ -416,6 +428,7 @@
     "auto-efdb7162171c8165",
     "auto-f00a3b0809e457f2",
     "auto-f03c56813f93173d",
+    "auto-f064f2e93bed17c7",
     "auto-f0be638e5c1fe79b",
     "auto-f0ed8ca1cc8c924d",
     "auto-f14e047c3d1a7059",
@@ -449,6 +462,136 @@
     "auto-ffd0ffe46e48e133"
   ],
   "entries": [
+    {
+      "id": "auto-748468ccb085a98a",
+      "title": "SixTONES SixTONES 1’MM AHEAD",
+      "start": "2027-05-14",
+      "end": "2027-05-14",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=5&yearId=2027",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-eb3c10a6a7783a0d",
+      "title": "SixTONES SixTONES 1’MM AHEAD",
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=5&yearId=2027",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-b7061210cc4f73ba",
+      "title": "SixTONES SixTONES 1’MM AHEAD",
+      "start": "2027-05-16",
+      "end": "2027-05-16",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=5&yearId=2027",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-23e337daacb7fc55",
+      "title": "サカナクション サカナクション SAKANAQUARIUM “二十”",
+      "start": "2027-05-29",
+      "end": "2027-05-29",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=5&yearId=2027",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-005bfab201e12921",
+      "title": "サカナクション サカナクション SAKANAQUARIUM “二十”",
+      "start": "2027-05-30",
+      "end": "2027-05-30",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=5&yearId=2027",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-35b105dd2a0146b6",
+      "title": "【受付終了】森のクラフト工房 干支かざり作り＜要事前申込＞",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/78101/",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-4e3ff9579945f180",
+      "title": "ガンバ大阪 vs アビスパ福岡",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "venue": "パナソニックスタジアム吹田",
+      "source": "ガンバ大阪 公式試合日程",
+      "url": "https://www.gamba-osaka.net/game/",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-dedf83907635f5ca",
+      "title": "ガンバ大阪 vs 名古屋グランパス",
+      "start": "2027-03-05",
+      "end": "2027-03-05",
+      "venue": "パナソニックスタジアム吹田",
+      "source": "ガンバ大阪 公式試合日程",
+      "url": "https://www.gamba-osaka.net/game/",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-9a4a9123ed40c6dd",
+      "title": "ガンバ大阪 vs 川崎フロンターレ",
+      "start": "2027-04-02",
+      "end": "2027-04-02",
+      "venue": "パナソニックスタジアム吹田",
+      "source": "ガンバ大阪 公式試合日程",
+      "url": "https://www.gamba-osaka.net/game/",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-4062ec39bbf05a38",
+      "title": "ガンバ大阪 vs V・ファーレン長崎",
+      "start": "2027-04-07",
+      "end": "2027-04-07",
+      "venue": "パナソニックスタジアム吹田",
+      "source": "ガンバ大阪 公式試合日程",
+      "url": "https://www.gamba-osaka.net/game/",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-f064f2e93bed17c7",
+      "title": "ガンバ大阪 vs ジェフユナイテッド千葉",
+      "start": "2027-04-18",
+      "end": "2027-04-18",
+      "venue": "パナソニックスタジアム吹田",
+      "source": "ガンバ大阪 公式試合日程",
+      "url": "https://www.gamba-osaka.net/game/",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-2c5a1a873a5c2634",
+      "title": "ガンバ大阪 vs 水戸ホーリーホック",
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "venue": "パナソニックスタジアム吹田",
+      "source": "ガンバ大阪 公式試合日程",
+      "url": "https://www.gamba-osaka.net/game/",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
+    {
+      "id": "auto-8718c4b25789618b",
+      "title": "ガンバ大阪 vs 清水エスパルス",
+      "start": "2027-05-30",
+      "end": "2027-05-30",
+      "venue": "パナソニックスタジアム吹田",
+      "source": "ガンバ大阪 公式試合日程",
+      "url": "https://www.gamba-osaka.net/game/",
+      "firstSeenAt": "2026-12-11T15:21:54.707742+00:00"
+    },
     {
       "id": "auto-933ace91d6e03349",
       "title": "ACEes",
@@ -1830,5 +1973,5 @@
       "firstSeenAt": "2026-11-01T07:23:42.709473+00:00"
     }
   ],
-  "updatedAt": "2026-12-10T23:03:55.818846+00:00"
+  "updatedAt": "2026-12-11T15:21:54.707742+00:00"
 }
