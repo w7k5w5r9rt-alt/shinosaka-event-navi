@@ -1,6 +1,6 @@
 {
   "version": "7.22-discovery-history",
-  "checkedAt": "2026-12-18T05:38:49.720655+00:00",
+  "checkedAt": "2026-12-18T15:08:04.934610+00:00",
   "newDiscoveries": [],
   "discoveryHistory": [
     {
@@ -38,22 +38,12 @@
   ],
   "historyInitialized": true,
   "confirmed": [],
-  "candidates": [
-    {
-      "id": "candidate-743934aa31720e76",
-      "title": "アフター万博をひらかたパークで！ 大阪・関西万博で話題を集めた“ふしぎな石ころ”が体験できる 「ノームとふしぎな石ころ」12月19日(土)より開催 - Newscast.jp",
-      "dateHint": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94c0JfTE5zX3lpblphT3IyMVdaWk5CQTVOczl3S21nU3lLV29VTy0xY050bnNnT2U2UU1sQ0Vmb2FkZVNWaGVPR25DQ2EwY1d6ekc1SE5KUktoY2djTnZxNVU3LVJXcVNSbjdn?oc=5",
-      "source": "GoogleニュースRSS（未確認）",
-      "published": "Thu, 10 Dec 2026 03:00:00 GMT",
-      "confidence": "candidate",
-      "relevance": 57,
-      "reason": "未来の開催日候補あり・公式照合が必要"
-    }
-  ],
+  "candidates": [],
   "queries": 5,
-  "successfulQueries": 5,
-  "errors": [],
+  "successfulQueries": 4,
+  "errors": [
+    "大阪 全国大会 学会 国際会議 開催: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "selectionPolicy": "未来184日以内の開催日を見出し・記事本文・イベント構造化データから確認できた候補のみ表示。検索年は自動更新。未確認はスコア加算なし。",
   "note": "未確認候補は総合需要に反映しません。公式確認済みでも定性的加点は実績に基づく予測ではありません。"
 }
