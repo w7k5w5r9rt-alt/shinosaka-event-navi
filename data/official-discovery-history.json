@@ -81,6 +81,7 @@
     "auto-29c1734ce437c571",
     "auto-2a848ed2625c090d",
     "auto-2ae8e2490cb6905e",
+    "auto-2b910be8ad054332",
     "auto-2bce4ec076428032",
     "auto-2be6f580392078e6",
     "auto-2c5a1a873a5c2634",
@@ -102,6 +103,7 @@
     "auto-3655ad266629d78f",
     "auto-36648a30553c6006",
     "auto-38eaa7983dee00cf",
+    "auto-3962a40365c4ac6f",
     "auto-397ff6f5091dfe8a",
     "auto-3ae88ad526687d51",
     "auto-3bc98b5c3df00c4b",
@@ -462,6 +464,26 @@
     "auto-ffd0ffe46e48e133"
   ],
   "entries": [
+    {
+      "id": "auto-2b910be8ad054332",
+      "title": "日本庭園ボランティアガイド（2027年2月）",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/79263/",
+      "firstSeenAt": "2026-12-18T12:58:52.866731+00:00"
+    },
+    {
+      "id": "auto-3962a40365c4ac6f",
+      "title": "日本庭園ボランティアガイド（2027年3月）",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "venue": "万博記念公園",
+      "source": "万博記念公園 公式イベント一覧",
+      "url": "https://www.expo70-park.jp/event/79265/",
+      "firstSeenAt": "2026-12-18T12:58:52.866731+00:00"
+    },
     {
       "id": "auto-748468ccb085a98a",
       "title": "SixTONES SixTONES 1’MM AHEAD",
@@ -1973,5 +1995,5 @@
       "firstSeenAt": "2026-11-01T07:23:42.709473+00:00"
     }
   ],
-  "updatedAt": "2026-12-18T05:35:41.834120+00:00"
+  "updatedAt": "2026-12-18T12:58:52.866731+00:00"
 }
