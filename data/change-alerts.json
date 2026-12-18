@@ -88,24 +88,24 @@
     "priority": "important"
   },
   {
-    "id": "change-4e16e69a85ce0c62",
+    "id": "change-1181a52e1f7d5f30",
     "type": "page_changed",
     "title": "京セラドーム大阪 公式スケジュール のページ変更を検知",
     "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
     "source": "京セラドーム大阪 公式スケジュール",
     "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=5&yearId=2027",
-    "detectedAt": "2026-12-17T22:14:00.241093+00:00",
+    "detectedAt": "2026-12-18T05:35:41.834120+00:00",
     "status": "要確認",
     "priority": "info"
   },
   {
-    "id": "change-5d9c68794fadd487",
+    "id": "change-bc74e8977103f2de",
     "type": "page_changed",
     "title": "万博記念公園 公式イベント一覧 のページ変更を検知",
     "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
     "source": "万博記念公園 公式イベント一覧",
     "url": "https://www.expo70-park.jp/events/during-events/",
-    "detectedAt": "2026-12-17T22:14:00.241093+00:00",
+    "detectedAt": "2026-12-18T05:35:41.834120+00:00",
     "status": "要確認",
     "priority": "info"
   },
@@ -116,7 +116,18 @@
     "message": "サイト取得失敗。中止とは判断しないでください。",
     "source": "インテックス大阪 公式イベント情報",
     "url": "https://www.intex-osaka.com/jp/event/",
-    "detectedAt": "2026-12-17T22:14:00.241093+00:00",
+    "detectedAt": "2026-12-18T05:35:41.834120+00:00",
+    "status": "要確認",
+    "priority": "info"
+  },
+  {
+    "id": "change-b3a882b80eada93b",
+    "type": "page_changed",
+    "title": "ガンバ大阪 公式試合日程 のページ変更を検知",
+    "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
+    "source": "ガンバ大阪 公式試合日程",
+    "url": "https://www.gamba-osaka.net/game/",
+    "detectedAt": "2026-12-18T05:35:41.834120+00:00",
     "status": "要確認",
     "priority": "info"
   },
@@ -128,17 +139,6 @@
     "source": "大阪城ホール 公式スケジュール",
     "url": "https://www.osaka-johall.com/event/?ym=202705",
     "detectedAt": "2026-12-17T22:14:00.241093+00:00",
-    "status": "要確認",
-    "priority": "info"
-  },
-  {
-    "id": "change-a24e951c272576d1",
-    "type": "page_changed",
-    "title": "ガンバ大阪 公式試合日程 のページ変更を検知",
-    "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
-    "source": "ガンバ大阪 公式試合日程",
-    "url": "https://www.gamba-osaka.net/game/",
-    "detectedAt": "2026-12-17T13:25:15.692390+00:00",
     "status": "要確認",
     "priority": "info"
   },
