@@ -1,6 +1,6 @@
 {
   "version": "7.22-discovery-history",
-  "checkedAt": "2026-12-19T14:22:44.199465+00:00",
+  "checkedAt": "2026-12-19T19:53:44.271881+00:00",
   "newDiscoveries": [],
   "discoveryHistory": [
     {
@@ -38,19 +38,7 @@
   ],
   "historyInitialized": true,
   "confirmed": [],
-  "candidates": [
-    {
-      "id": "candidate-743934aa31720e76",
-      "title": "アフター万博をひらかたパークで！ 大阪・関西万博で話題を集めた“ふしぎな石ころ”が体験できる 「ノームとふしぎな石ころ」12月19日(土)より開催 - Newscast.jp",
-      "dateHint": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jaXA1a3FzbnAtSkdZYTFpVHFTaEd6ZGFZbU9JbTI4bnItZzk3WDJVZnNhN1c5WjNlZ09aUldpN3plcWJQWWJB?oc=5",
-      "source": "GoogleニュースRSS（未確認）",
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "confidence": "candidate",
-      "relevance": 57,
-      "reason": "未来の開催日候補あり・公式照合が必要"
-    }
-  ],
+  "candidates": [],
   "queries": 5,
   "successfulQueries": 5,
   "errors": [],
