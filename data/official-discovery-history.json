@@ -87,6 +87,7 @@
     "auto-2c5a1a873a5c2634",
     "auto-2d3a0a02cc5610c9",
     "auto-2d40195e6e973ca2",
+    "auto-2d9fbc1f5385850b",
     "auto-2e4b26288afd5ac8",
     "auto-2f3b6e3e32d1d121",
     "auto-30d12034687c947a",
@@ -124,6 +125,7 @@
     "auto-45761d78b29ea4ec",
     "auto-4583acf95eb95076",
     "auto-45abd201b01e97b4",
+    "auto-47126ae4badb9005",
     "auto-47bd9527a3809000",
     "auto-48261b63836d3a53",
     "auto-487d1db537f0b29b",
@@ -264,6 +266,7 @@
     "auto-933ace91d6e03349",
     "auto-941233067afd9156",
     "auto-95a33c88a182b191",
+    "auto-96762d3538cd266f",
     "auto-9679b332b35ec833",
     "auto-96cda0f15528b6ae",
     "auto-96f2ee93ec96b239",
@@ -303,6 +306,8 @@
     "auto-a5d7e6099b1960b2",
     "auto-a5fe388f4f7e72f5",
     "auto-a603a63923a933bc",
+    "auto-a6fb91128c61513c",
+    "auto-a71ee86b9ebd1764",
     "auto-a819c73ac86b1c6c",
     "auto-a830c9a421e40243",
     "auto-a9758b4259b8a226",
@@ -320,14 +325,17 @@
     "auto-b048f696bc8015ec",
     "auto-b07cd4cd2a545037",
     "auto-b092f594f6b31c90",
+    "auto-b31c7e7d88def29a",
     "auto-b378db4c13ae6d52",
     "auto-b46dcd1000f0ac04",
     "auto-b48e4a74b562710b",
     "auto-b583bd2c9fcf97ef",
+    "auto-b66b42e35905ed28",
     "auto-b7061210cc4f73ba",
     "auto-b7b23d3499b4e69e",
     "auto-b7c31af4f820af18",
     "auto-b8cd23d658111861",
+    "auto-bc4ee3588fedbbbe",
     "auto-bc67d37412bb1c0d",
     "auto-bc905235622d8b2b",
     "auto-bcce7cdcf200bef3",
@@ -427,6 +435,7 @@
     "auto-ed959ce2089da0be",
     "auto-ee2074abfac99f5f",
     "auto-ef3f69621982717e",
+    "auto-efd6d55e293e63dd",
     "auto-efdb7162171c8165",
     "auto-f00a3b0809e457f2",
     "auto-f03c56813f93173d",
@@ -451,6 +460,7 @@
     "auto-f7ee87e42aa1a847",
     "auto-f8e5a78f19a5fd48",
     "auto-f8f0affda4769a3a",
+    "auto-f8f90d7a8cb80b46",
     "auto-f944967a046bb04d",
     "auto-fa856d010fdfa065",
     "auto-faf10c0de6710819",
@@ -464,6 +474,106 @@
     "auto-ffd0ffe46e48e133"
   ],
   "entries": [
+    {
+      "id": "auto-47126ae4badb9005",
+      "title": "オープン戦 オリックスvsDeNA",
+      "start": "2027-03-02",
+      "end": "2027-03-02",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027",
+      "firstSeenAt": "2026-12-20T05:16:10.387197+00:00"
+    },
+    {
+      "id": "auto-efd6d55e293e63dd",
+      "title": "オープン戦 オリックスvsDeNA",
+      "start": "2027-03-03",
+      "end": "2027-03-03",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027",
+      "firstSeenAt": "2026-12-20T05:16:10.387197+00:00"
+    },
+    {
+      "id": "auto-2d9fbc1f5385850b",
+      "title": "オープン戦 オリックスvs巨人",
+      "start": "2027-03-05",
+      "end": "2027-03-05",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027",
+      "firstSeenAt": "2026-12-20T05:16:10.387197+00:00"
+    },
+    {
+      "id": "auto-b66b42e35905ed28",
+      "title": "オープン戦 オリックスvs巨人",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027",
+      "firstSeenAt": "2026-12-20T05:16:10.387197+00:00"
+    },
+    {
+      "id": "auto-f8f90d7a8cb80b46",
+      "title": "オープン戦 オリックスvs日本ハム",
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027",
+      "firstSeenAt": "2026-12-20T05:16:10.387197+00:00"
+    },
+    {
+      "id": "auto-a6fb91128c61513c",
+      "title": "オープン戦 オリックスvsヤクルト",
+      "start": "2027-03-09",
+      "end": "2027-03-09",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027",
+      "firstSeenAt": "2026-12-20T05:16:10.387197+00:00"
+    },
+    {
+      "id": "auto-bc4ee3588fedbbbe",
+      "title": "オープン戦 オリックスvsヤクルト",
+      "start": "2027-03-10",
+      "end": "2027-03-10",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027",
+      "firstSeenAt": "2026-12-20T05:16:10.387197+00:00"
+    },
+    {
+      "id": "auto-a71ee86b9ebd1764",
+      "title": "オープン戦 オリックスvs阪神",
+      "start": "2027-03-19",
+      "end": "2027-03-19",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027",
+      "firstSeenAt": "2026-12-20T05:16:10.387197+00:00"
+    },
+    {
+      "id": "auto-96762d3538cd266f",
+      "title": "オープン戦 阪神vsオリックス",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027",
+      "firstSeenAt": "2026-12-20T05:16:10.387197+00:00"
+    },
+    {
+      "id": "auto-b31c7e7d88def29a",
+      "title": "オープン戦 オリックスvs阪神",
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "venue": "京セラドーム大阪",
+      "source": "京セラドーム大阪 公式スケジュール",
+      "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027",
+      "firstSeenAt": "2026-12-20T05:16:10.387197+00:00"
+    },
     {
       "id": "auto-2b910be8ad054332",
       "title": "日本庭園ボランティアガイド（2027年2月）",
@@ -1995,5 +2105,5 @@
       "firstSeenAt": "2026-11-01T07:23:42.709473+00:00"
     }
   ],
-  "updatedAt": "2026-12-19T21:28:21.305066+00:00"
+  "updatedAt": "2026-12-20T05:16:10.387197+00:00"
 }
