@@ -99,46 +99,57 @@
     "priority": "important"
   },
   {
-    "id": "change-cfc61e944de66d44",
+    "id": "change-8a2c1a644efa0d8b",
     "type": "page_changed",
     "title": "京セラドーム大阪 公式スケジュール のページ変更を検知",
     "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
     "source": "京セラドーム大阪 公式スケジュール",
     "url": "https://www.kyoceradome-osaka.jp/schedule/?monthId=5&yearId=2027",
-    "detectedAt": "2026-12-21T05:52:41.056315+00:00",
+    "detectedAt": "2026-12-21T15:44:54.855987+00:00",
     "status": "要確認",
     "priority": "info"
   },
   {
-    "id": "change-ae443d0fb6347fe3",
+    "id": "change-e775292318759b1d",
     "type": "page_changed",
     "title": "万博記念公園 公式イベント一覧 のページ変更を検知",
     "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
     "source": "万博記念公園 公式イベント一覧",
     "url": "https://www.expo70-park.jp/events/during-events/",
-    "detectedAt": "2026-12-21T05:52:41.056315+00:00",
+    "detectedAt": "2026-12-21T15:44:54.855987+00:00",
     "status": "要確認",
     "priority": "info"
   },
   {
-    "id": "fetch-error-fb286897b5f3f596",
+    "id": "fetch-error-b47968b37d734ca5",
     "type": "fetch_error",
     "title": "インテックス大阪 公式イベント情報 の取得に失敗",
     "message": "サイト取得失敗。中止とは判断しないでください。",
     "source": "インテックス大阪 公式イベント情報",
     "url": "https://www.intex-osaka.com/jp/event/",
-    "detectedAt": "2026-12-21T05:52:41.056315+00:00",
+    "detectedAt": "2026-12-21T15:44:54.855987+00:00",
     "status": "要確認",
     "priority": "info"
   },
   {
-    "id": "change-e59043cd91755148",
+    "id": "change-aad6038597ee99d5",
     "type": "page_changed",
     "title": "ガンバ大阪 公式試合日程 のページ変更を検知",
     "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
     "source": "ガンバ大阪 公式試合日程",
     "url": "https://www.gamba-osaka.net/game/",
-    "detectedAt": "2026-12-21T05:52:41.056315+00:00",
+    "detectedAt": "2026-12-21T15:44:54.855987+00:00",
+    "status": "要確認",
+    "priority": "info"
+  },
+  {
+    "id": "change-5f825db97b1f3c5f",
+    "type": "page_changed",
+    "title": "大阪城ホール 公式スケジュール のページ変更を検知",
+    "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
+    "source": "大阪城ホール 公式スケジュール",
+    "url": "https://www.osaka-johall.com/event/?ym=202703",
+    "detectedAt": "2026-12-21T15:44:54.855987+00:00",
     "status": "要確認",
     "priority": "info"
   },
@@ -150,17 +161,6 @@
     "source": "コスモスクエア開発協議会（インテックス大阪予定表）",
     "url": "https://www.cosmosquare-djc.jp/eventinfo/",
     "detectedAt": "2026-12-21T05:52:41.056315+00:00",
-    "status": "要確認",
-    "priority": "info"
-  },
-  {
-    "id": "change-39deeb564e4d027f",
-    "type": "page_changed",
-    "title": "大阪城ホール 公式スケジュール のページ変更を検知",
-    "message": "ページの変更を検知。イベントの変更・中止を意味するとは限りません。",
-    "source": "大阪城ホール 公式スケジュール",
-    "url": "https://www.osaka-johall.com/event/?ym=202705",
-    "detectedAt": "2026-12-20T21:45:05.496390+00:00",
     "status": "要確認",
     "priority": "info"
   },

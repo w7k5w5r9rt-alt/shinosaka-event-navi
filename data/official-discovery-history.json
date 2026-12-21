@@ -35,6 +35,7 @@
     "auto-1574a6955ae5582e",
     "auto-159ed1fef66f62bd",
     "auto-163646e7b2444ca7",
+    "auto-165eb104162709a4",
     "auto-167d3d87026b1e5f",
     "auto-1712aee52f4da69d",
     "auto-175e1945eb42983f",
@@ -85,6 +86,7 @@
     "auto-2a848ed2625c090d",
     "auto-2ae8e2490cb6905e",
     "auto-2b910be8ad054332",
+    "auto-2b96404dbfd3b720",
     "auto-2bce4ec076428032",
     "auto-2be6f580392078e6",
     "auto-2c5a1a873a5c2634",
@@ -254,6 +256,7 @@
     "auto-820728ce46827f93",
     "auto-823ea7a2065bc428",
     "auto-8326d3a2868d5ac2",
+    "auto-83b4049164ea6f09",
     "auto-83c16251dacc99cb",
     "auto-84367b50f8df4fc1",
     "auto-852bd59f58180fe8",
@@ -273,6 +276,7 @@
     "auto-8bdcd8a96b328dd9",
     "auto-8d8b2e5e5aef7999",
     "auto-8e035f094e7aedae",
+    "auto-8e7cd3b97fed6d93",
     "auto-8f2c2a87698e5c37",
     "auto-8f2c5e9b636e6f45",
     "auto-91cb2642efd98771",
@@ -496,6 +500,46 @@
     "auto-ffd0ffe46e48e133"
   ],
   "entries": [
+    {
+      "id": "auto-2b96404dbfd3b720",
+      "title": "Aぇ! group",
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "venue": "大阪城ホール",
+      "source": "大阪城ホール 公式スケジュール",
+      "url": "https://www.osaka-johall.com/event/?ym=202703",
+      "firstSeenAt": "2026-12-21T15:44:54.855987+00:00"
+    },
+    {
+      "id": "auto-83b4049164ea6f09",
+      "title": "Aぇ! group",
+      "start": "2027-03-28",
+      "end": "2027-03-28",
+      "venue": "大阪城ホール",
+      "source": "大阪城ホール 公式スケジュール",
+      "url": "https://www.osaka-johall.com/event/?ym=202703",
+      "firstSeenAt": "2026-12-21T15:44:54.855987+00:00"
+    },
+    {
+      "id": "auto-8e7cd3b97fed6d93",
+      "title": "Aぇ! group",
+      "start": "2027-03-29",
+      "end": "2027-03-29",
+      "venue": "大阪城ホール",
+      "source": "大阪城ホール 公式スケジュール",
+      "url": "https://www.osaka-johall.com/event/?ym=202703",
+      "firstSeenAt": "2026-12-21T15:44:54.855987+00:00"
+    },
+    {
+      "id": "auto-165eb104162709a4",
+      "title": "Aぇ! group",
+      "start": "2027-03-31",
+      "end": "2027-03-31",
+      "venue": "大阪城ホール",
+      "source": "大阪城ホール 公式スケジュール",
+      "url": "https://www.osaka-johall.com/event/?ym=202703",
+      "firstSeenAt": "2026-12-21T15:44:54.855987+00:00"
+    },
     {
       "id": "auto-51934bf5578b927e",
       "title": "moricara冬企画「えんぎもん」めぐり",
@@ -2347,5 +2391,5 @@
       "firstSeenAt": "2026-11-01T07:23:42.709473+00:00"
     }
   ],
-  "updatedAt": "2026-12-21T05:52:41.056315+00:00"
+  "updatedAt": "2026-12-21T15:44:54.855987+00:00"
 }
