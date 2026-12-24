@@ -342,6 +342,7 @@
     "auto-acba6331d00f275c",
     "auto-acd7afd9a34675b7",
     "auto-ad08f46e8f28fbca",
+    "auto-addde2abc87e710a",
     "auto-ae7928d793156d35",
     "auto-aebd6902075ec01f",
     "auto-b048f696bc8015ec",
@@ -500,6 +501,16 @@
     "auto-ffd0ffe46e48e133"
   ],
   "entries": [
+    {
+      "id": "auto-addde2abc87e710a",
+      "title": "ASOBIEXPO OSAKA 2027",
+      "start": "2027-04-27",
+      "end": "2027-04-27",
+      "venue": "大阪城ホール",
+      "source": "大阪城ホール 公式スケジュール",
+      "url": "https://www.osaka-johall.com/event/?ym=202704",
+      "firstSeenAt": "2026-12-24T18:55:13.809521+00:00"
+    },
     {
       "id": "auto-2b96404dbfd3b720",
       "title": "Aぇ! group",
@@ -2391,5 +2402,5 @@
       "firstSeenAt": "2026-11-01T07:23:42.709473+00:00"
     }
   ],
-  "updatedAt": "2026-12-24T06:21:34.556820+00:00"
+  "updatedAt": "2026-12-24T18:55:13.809521+00:00"
 }
