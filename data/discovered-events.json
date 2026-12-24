@@ -1,6 +1,6 @@
 {
   "version": "7.22-discovery-history",
-  "checkedAt": "2026-12-23T19:09:47.124140+00:00",
+  "checkedAt": "2026-12-24T00:31:01.356948+00:00",
   "newDiscoveries": [],
   "discoveryHistory": [
     {
@@ -40,8 +40,11 @@
   "confirmed": [],
   "candidates": [],
   "queries": 5,
-  "successfulQueries": 5,
-  "errors": [],
+  "successfulQueries": 3,
+  "errors": [
+    "大阪 大規模 イベント 開催 2026 2027: HTTPError: HTTP Error 429: Too Many Requests",
+    "大阪 交通規制 大規模 催し: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "selectionPolicy": "未来184日以内の開催日を見出し・記事本文・イベント構造化データから確認できた候補のみ表示。検索年は自動更新。未確認はスコア加算なし。",
   "note": "未確認候補は総合需要に反映しません。公式確認済みでも定性的加点は実績に基づく予測ではありません。"
 }
