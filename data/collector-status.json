@@ -12,7 +12,7 @@
       "suspect_empty": 0,
       "error": 0,
       "extracted": 84,
-      "lastCheckedAt": "2026-12-29T07:22:40.733621+00:00"
+      "lastCheckedAt": "2026-12-29T20:08:12.716639+00:00"
     },
     "大阪城ホール": {
       "ok": 0,
@@ -22,7 +22,7 @@
       "suspect_empty": 0,
       "error": 6,
       "extracted": 0,
-      "lastCheckedAt": "2026-12-29T07:22:40.733621+00:00"
+      "lastCheckedAt": "2026-12-29T20:08:12.716639+00:00"
     },
     "インテックス大阪": {
       "ok": 1,
@@ -32,7 +32,7 @@
       "suspect_empty": 0,
       "error": 1,
       "extracted": 51,
-      "lastCheckedAt": "2026-12-29T07:22:40.733621+00:00"
+      "lastCheckedAt": "2026-12-29T20:08:12.716639+00:00"
     },
     "万博記念公園": {
       "ok": 1,
@@ -42,7 +42,7 @@
       "suspect_empty": 0,
       "error": 0,
       "extracted": 15,
-      "lastCheckedAt": "2026-12-29T07:22:40.733621+00:00"
+      "lastCheckedAt": "2026-12-29T20:08:12.716639+00:00"
     },
     "パナソニックスタジアム吹田": {
       "ok": 1,
@@ -52,7 +52,7 @@
       "suspect_empty": 0,
       "error": 0,
       "extracted": 8,
-      "lastCheckedAt": "2026-12-29T07:22:40.733621+00:00"
+      "lastCheckedAt": "2026-12-29T20:08:12.716639+00:00"
     },
     "大阪市内（会場要確認）": {
       "ok": 1,
@@ -62,10 +62,10 @@
       "suspect_empty": 0,
       "error": 0,
       "extracted": 6,
-      "lastCheckedAt": "2026-12-29T07:22:40.733621+00:00"
+      "lastCheckedAt": "2026-12-29T20:08:12.716639+00:00"
     }
   },
-  "checkedAt": "2026-12-29T07:22:40.733621+00:00",
+  "checkedAt": "2026-12-29T20:08:12.716639+00:00",
   "sources": 17,
   "fetched": 10,
   "structuredEventsExtractedThisRun": 164,
