@@ -1,8 +1,25 @@
 {
   "version": "7.22-discovery-history",
-  "checkedAt": "2026-12-31T16:32:04.814315+00:00",
-  "newDiscoveries": [],
+  "checkedAt": "2027-01-01T01:27:54.248519+00:00",
+  "newDiscoveries": [
+    {
+      "id": "candidate-e2d949bfc208c877",
+      "title": "画像2 / 6＞「なにわ淀川花火大会」が3年ぶりに開催！関西有数の夏の祭典の主要ルートや混雑度もチェック！ - ウォーカープラス",
+      "eventDate": "2027-02-06",
+      "detectedAt": "2027-01-01T01:27:54.248519+00:00",
+      "status": "candidate",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaYk04YmZFeGRKUkNLOVM4VnlkZ3JGdkNNWlJyMmlxdW9KaWdRb09ZdWdmeDdyc09YZWdxc0N3VGVYTnBLWVdhSjRCSGJ2aUZxeUZsOFlVSnFSeDR3dVExclRhZWhsQkJySlRrV1Jn?oc=5"
+    }
+  ],
   "discoveryHistory": [
+    {
+      "id": "candidate-e2d949bfc208c877",
+      "title": "画像2 / 6＞「なにわ淀川花火大会」が3年ぶりに開催！関西有数の夏の祭典の主要ルートや混雑度もチェック！ - ウォーカープラス",
+      "eventDate": "2027-02-06",
+      "detectedAt": "2027-01-01T01:27:54.248519+00:00",
+      "status": "candidate",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaYk04YmZFeGRKUkNLOVM4VnlkZ3JGdkNNWlJyMmlxdW9KaWdRb09ZdWdmeDdyc09YZWdxc0N3VGVYTnBLWVdhSjRCSGJ2aUZxeUZsOFlVSnFSeDR3dVExclRhZWhsQkJySlRrV1Jn?oc=5"
+    },
     {
       "id": "candidate-743934aa31720e76",
       "title": "アフター万博をひらかたパークで！大阪・関西万博で話題を集めた“ふしぎな石ころ”が体験できる「ノームとふしぎな石ころ」12月19日(土)より開催 - osaka style",
@@ -38,12 +55,22 @@
   ],
   "historyInitialized": true,
   "confirmed": [],
-  "candidates": [],
-  "queries": 5,
-  "successfulQueries": 4,
-  "errors": [
-    "大阪 花火大会 祭り 開催: HTTPError: HTTP Error 429: Too Many Requests"
+  "candidates": [
+    {
+      "id": "candidate-e2d949bfc208c877",
+      "title": "画像2 / 6＞「なにわ淀川花火大会」が3年ぶりに開催！関西有数の夏の祭典の主要ルートや混雑度もチェック！ - ウォーカープラス",
+      "dateHint": "2027-02-06",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaYk04YmZFeGRKUkNLOVM4VnlkZ3JGdkNNWlJyMmlxdW9KaWdRb09ZdWdmeDdyc09YZWdxc0N3VGVYTnBLWVdhSjRCSGJ2aUZxeUZsOFlVSnFSeDR3dVExclRhZWhsQkJySlRrV1Jn?oc=5",
+      "source": "GoogleニュースRSS（未確認）",
+      "published": "Wed, 30 Dec 2026 22:16:52 GMT",
+      "confidence": "candidate",
+      "relevance": 83,
+      "reason": "未来の開催日候補あり・公式照合が必要"
+    }
   ],
+  "queries": 5,
+  "successfulQueries": 5,
+  "errors": [],
   "selectionPolicy": "未来184日以内の開催日を見出し・記事本文・イベント構造化データから確認できた候補のみ表示。検索年は自動更新。未確認はスコア加算なし。",
   "note": "未確認候補は総合需要に反映しません。公式確認済みでも定性的加点は実績に基づく予測ではありません。"
 }
