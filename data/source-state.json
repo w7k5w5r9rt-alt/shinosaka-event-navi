@@ -1,7 +1,7 @@
 {
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=1&yearId=2027": {
-    "hash": "0f05efee26d253aa37782a47100a6cb8024dd3ca255a4af1708fcb8cd92bce46",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
+    "hash": "e01f9365d554aeaafd5e8e3824a6a27a7f52aec86fc74597bc70b6ab1958df7d",
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
     "status": "ok",
     "extracted": 16,
     "previousExtracted": 16,
@@ -9,8 +9,8 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=2&yearId=2027": {
-    "hash": "6f7be427a756aa9dafef8c054e658b54f7c1a61c1e1462aba53aff37bbec3bf7",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
+    "hash": "e3b2835e012273b7d5be02122da0a60ec9488a062722c38d4ce15a35b94e6622",
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
     "status": "ok",
     "extracted": 9,
     "previousExtracted": 9,
@@ -18,8 +18,8 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=3&yearId=2027": {
-    "hash": "d3deab9f5a1afd6d69daa506a6c0bfd1ad78e06bbddb9e3357055028e135f348",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
+    "hash": "39668857ee28d48552c877ba838975cb2a1765e4c6c048e2a3ebd265c06f9108",
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
     "status": "ok",
     "extracted": 17,
     "previousExtracted": 17,
@@ -27,8 +27,8 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=4&yearId=2027": {
-    "hash": "af2d96353f6caa067e4d3cc91f6f20f80a8d2c2cc563f00a9f3a9598231a2c59",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
+    "hash": "86ba7f985aff8cc1fa2ed0c9f3c2e193cc64b4a1ffa659822e173ebe791e957d",
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
     "status": "ok",
     "extracted": 16,
     "previousExtracted": 16,
@@ -36,8 +36,8 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=5&yearId=2027": {
-    "hash": "6316f0fe7df32174dc29cb8c6fbb6a0f5685173896fb6e5cca25405580448b0a",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
+    "hash": "f19d55058a18bbc943ed1a2f4601020d36b2d182795a1f021e054da56652d80b",
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
     "status": "ok",
     "extracted": 15,
     "previousExtracted": 15,
@@ -45,8 +45,8 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.kyoceradome-osaka.jp/schedule/?monthId=6&yearId=2027": {
-    "hash": "a69fe17de135dcb4aaf4581e76e4a86dacc30070bb93fc30b87596d1c2bdb1e5",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
+    "hash": "a9e0dcdccf8559a25780ff47343466946e9feec2d171c90434d5306a6b305d51",
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
     "status": "ok",
     "extracted": 16,
     "previousExtracted": 16,
@@ -54,78 +54,64 @@
     "venue": "京セラドーム大阪"
   },
   "https://www.osaka-johall.com/event/?ym=202701": {
-    "hash": "1539a6c50f0c8a4ac1feaee0948d9fa5022a4f3b538999c800d2326638a91d3e",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
-    "status": "ok",
-    "extracted": 6,
-    "previousExtracted": 6,
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.osaka-johall.com', port=443): Max retries exceeded with url: /event/?ym=202701 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.osaka-johall.com', port=443) at 0x7f7a0ad65100>, 'Connection to www.osaka-johall.com timed out. (connect timeout=25)'))",
     "method": "johall",
     "venue": "大阪城ホール"
   },
   "https://www.osaka-johall.com/event/?ym=202702": {
-    "hash": "e1ad9670b50f327fb239191194c7aa2cde643f578c05d1642baad9a2d0af0a55",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
-    "status": "empty_confirmed",
-    "extracted": 0,
-    "previousExtracted": 0,
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.osaka-johall.com', port=443): Max retries exceeded with url: /event/?ym=202702 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.osaka-johall.com', port=443) at 0x7f7a0ad65eb0>, 'Connection to www.osaka-johall.com timed out. (connect timeout=25)'))",
     "method": "johall",
     "venue": "大阪城ホール"
   },
   "https://www.osaka-johall.com/event/?ym=202703": {
-    "hash": "4f19d7272cef2fea00068fd6ccdb1e51365e02bf3ae74d1cedc4a119f7865a63",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
-    "status": "ok",
-    "extracted": 12,
-    "previousExtracted": 12,
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.osaka-johall.com', port=443): Max retries exceeded with url: /event/?ym=202703 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.osaka-johall.com', port=443) at 0x7f7a0ad66300>, 'Connection to www.osaka-johall.com timed out. (connect timeout=25)'))",
     "method": "johall",
     "venue": "大阪城ホール"
   },
   "https://www.osaka-johall.com/event/?ym=202704": {
-    "hash": "cc59184485f25f4853ba2551d3cdc620c6c07d2962ada6f6de118bd97a6707b5",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
-    "status": "ok",
-    "extracted": 9,
-    "previousExtracted": 9,
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.osaka-johall.com', port=443): Max retries exceeded with url: /event/?ym=202704 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.osaka-johall.com', port=443) at 0x7f7a0ad654c0>, 'Connection to www.osaka-johall.com timed out. (connect timeout=25)'))",
     "method": "johall",
     "venue": "大阪城ホール"
   },
   "https://www.osaka-johall.com/event/?ym=202705": {
-    "hash": "730f77823c6a83bf579ae06ab5b718fb41bc456584995c4926dd48002683e86e",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
-    "status": "ok",
-    "extracted": 14,
-    "previousExtracted": 14,
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.osaka-johall.com', port=443): Max retries exceeded with url: /event/?ym=202705 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.osaka-johall.com', port=443) at 0x7f7a0ad669f0>, 'Connection to www.osaka-johall.com timed out. (connect timeout=25)'))",
     "method": "johall",
     "venue": "大阪城ホール"
   },
   "https://www.osaka-johall.com/event/?ym=202706": {
-    "hash": "d3de7b772fed2c74b6700f0b688c6dad1d6a0c9c7bd46c02e670c2f23c95a3b6",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
-    "status": "ok",
-    "extracted": 4,
-    "previousExtracted": 4,
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.osaka-johall.com', port=443): Max retries exceeded with url: /event/?ym=202706 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.osaka-johall.com', port=443) at 0x7f7a0ad67320>, 'Connection to www.osaka-johall.com timed out. (connect timeout=25)'))",
     "method": "johall",
     "venue": "大阪城ホール"
   },
   "https://www.intex-osaka.com/jp/event/": {
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
     "status": "error",
-    "error": "HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f3428c2f8c0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=25)'))",
+    "error": "HTTPSConnectionPool(host='www.intex-osaka.com', port=443): Max retries exceeded with url: /jp/event/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.intex-osaka.com', port=443) at 0x7f7a0ad67bf0>, 'Connection to www.intex-osaka.com timed out. (connect timeout=25)'))",
     "method": "structured",
     "venue": "インテックス大阪"
   },
   "https://www.expo70-park.jp/events/during-events/": {
-    "hash": "7279fc3fc66f8cab7898737471e925ea0ffc25ac56e523574aa83438120f7a62",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
-    "status": "ok",
-    "extracted": 15,
-    "previousExtracted": 15,
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.expo70-park.jp', port=443): Max retries exceeded with url: /events/during-events/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.expo70-park.jp', port=443) at 0x7f7a0ae54500>, 'Connection to www.expo70-park.jp timed out. (connect timeout=25)'))",
     "method": "expo_park",
     "venue": "万博記念公園"
   },
   "https://www.gamba-osaka.net/game/": {
-    "hash": "50f8f8fdc97dcef237200c9d2936696e9342744e6444098cc5d7f5bde5e54a20",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
+    "hash": "56aa13b17f7f4e7da430fef63bb7fb95c9c3df523c943a15ec3a2717d1d0de44",
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
     "status": "ok",
     "extracted": 8,
     "previousExtracted": 8,
@@ -134,7 +120,7 @@
   },
   "https://mice.osaka-info.jp/businesses/calendar/_partial/ja/index.html": {
     "hash": "a4373d9a436355952045d25a897ca91f15464ba2175561326c2becadcc6fa363",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
     "status": "ok",
     "extracted": 6,
     "previousExtracted": 6,
@@ -142,11 +128,9 @@
     "venue": "大阪市内（会場要確認）"
   },
   "https://www.cosmosquare-djc.jp/eventinfo/": {
-    "hash": "a4bc939a80288e79db42187d3be372308f535abcf1ce8859c64df75f2acc0865",
-    "checkedAt": "2027-01-02T06:43:48.858864+00:00",
-    "status": "ok",
-    "extracted": 50,
-    "previousExtracted": 50,
+    "checkedAt": "2027-01-02T18:33:32.635882+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.cosmosquare-djc.jp', port=443): Max retries exceeded with url: /eventinfo/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cosmosquare-djc.jp', port=443) at 0x7f7a0a63f560>, 'Connection to www.cosmosquare-djc.jp timed out. (connect timeout=25)'))",
     "method": "intex_supplement",
     "venue": "インテックス大阪"
   }
